@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #622e24, #e66444);
+      color: #fff;
+    }
+    .filter-box {
+      background: rgba(0,0,0,0.5);
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    .poster {
+      width: 200px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .poster:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    }
+  #sportsCarousel img {
+    max-height: 400px;   
+    width: auto;        
+    margin: auto;     
+    border-radius: 10px; 
+  }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">BookMyShow Clone</a>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link" href="streams.html">Streams</a></li>
+        <li class="nav-item"><a class="nav-link active" href="sports.html">Sports</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+<div id="sportsCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./sp.jpeg" class="d-block mx-auto" style="width:70%; height:auto" alt="Match 1">
+    </div>
+    <div class="carousel-item">
+      <img src="./sp1.jpeg" class="d-block mx-auto" style="width:70%; height:auto" alt="Match 2">
+    </div>
+    <div class="carousel-item">
+      <img src="sp2.png" class="d-block mx-auto" style="width:70%; height:auto" alt="Match 3">
+    </div>
+    <div class="carousel-item active">
+      <img src="sp3.jpg" class="d-block mx-auto" style="width:70%; height:auto" alt="Match 4">
+    </div>
+    <div class="carousel-item active">
+      <img src="sp4.png" class="d-block mx-auto" style="width:70%; height:auto" alt="Match 5">
+    </div>
+    <div class="carousel-item active">
+      <img src="sp5.jpg" class="d-block mx-auto" style="width:70%; height:auto" alt="Match 6">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#sportsCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#sportsCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<div class="container-fluid mt-4">
+  <div class="row">
+    <!-- Filters -->
+    <div class="col-md-3">
+      <div class="filter-box">
+        <h5>Categories</h5>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Cricket</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Football</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Tennis</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Badminton</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Hockey</label></div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="col-md-9">
+      <h3 class="mb-3">Upcoming Matches</h3>
+      <div class="d-flex flex-wrap gap-3">
+        <img src="./cricket.jpeg" class="poster">
+        <img src="./football.webp" class="poster">
+        <img src="./tennis.jpg" class="poster">
+        <img src="./badminton.webp" class="poster">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

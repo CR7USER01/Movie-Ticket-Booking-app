@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Movies - Anvi Movies</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f172a;
+      color: white;
+    }
+
+    /* Navbar */
+    nav {
+      background: #1e293b;
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Brand */
+    .brand {
+      font-size: 26px;
+      font-weight: bold;
+      color: #e50914;
+      /* Netflix-style red */
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Nav links */
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #e2e8f0;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+      /* light blue hover */
+    }
+
+    /* City dropdown */
+    .city-select {
+      background: #334155;
+      border: none;
+      color: white;
+      font-size: 15px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .city-select option {
+      color: black;
+      /* options visible */
+    }
+
+    /* Selected city text */
+    #cityName {
+      margin-left: 12px;
+      font-weight: bold;
+      font-size: 15px;
+      color: #38bdf8;
+    }
+
+
+
+    .form-select,
+    .btn {
+      border-radius: 20px;
+    }
+
+    h2 {
+      color: #f5f4ee;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    .carousel-item img {
+      height: 450px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .carousel-caption {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .carousel-caption h5 {
+      font-size: 22px;
+      font-weight: bold;
+      color: #FFD700;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-size: 100%, 100%;
+      background-image: none;
+      /* remove broken svg */
+    }
+
+    .carousel-control-prev-icon::after {
+      content: '<';
+      /* Left arrow */
+      font-size: 2rem;
+      color: black;
+      font-weight: bold;
+    }
+
+    .carousel-control-next-icon::after {
+      content: '>';
+      /* Right arrow */
+      font-size: 2rem;
+      color: black;
+      font-weight: bold;
+    }
+
+    .btn-book {
+      background: #ff4757;
+      border: none;
+      border-radius: 25px;
+      padding: 8px 20px;
+      font-weight: bold;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    .btn-book:hover {
+      background: #e84118;
+      transform: scale(1.05);
+    }
+
+    .card img {
+      height: 250px;
+      object-fit: cover;
+      /* fill card but crop */
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container my-4">
+
+    <!-- Navbar with City & Sign In -->
+    <!-- Bootstrap Navbar -->
+
+    <nav>
+      <div class="brand">Anvi Movies</div>
+      <div class="nav-links">
+        <select id="citySelect" onchange="updateCity()">
+          <option value="">Choose City</option>
+          <option value="Bhubaneswar">Bhubaneswar</option>
+          <option value="Berhampur">Berhampur</option>
+          <option value="Cuttack">Cuttack</option>
+          <option value="Puri">Puri</option>
+        </select>
+        <span id="cityName" style="margin-left:10px; font-weight:bold;"></span>
+        <a href="movies.html">Movies</a>
+        <a href="streams.html">Streams</a>
+        <a href="sports.html">Sports</a>
+      </div>
+    </nav>
+
+    <script>
+      function updateCity() {
+        let city = document.getElementById("citySelect").value;
+        document.getElementById("cityName").innerText = city;
+      }
+    </script>
+
+
+    <!-- Heading -->
+    <h2 class="mb-4 text-center fw-bold">🍿 Recommended Movies</h2>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <div id="movieCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- First Slide -->
+        <div class="carousel-item active">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./avengers.jpg" class="card-img-top" alt="Avengers">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Avengers</h5>
+                  <a href="avengers.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./doctor strange.jpg" class="card-img-top" alt="Doctor Strange">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Doctor Strange</h5>
+                  <a href="doctorstrange.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./3 idiots.webp" class="card-img-top" alt="3 Idiots">
+                <div class="card-body text-center">
+                  <h5 class="card-title">3 Idiots</h5>
+                  <a href="3idiots.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second Slide -->
+        <div class="carousel-item">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./bullet train.jpeg" class="card-img-top" alt="Bullet Train">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Bullet Train</h5>
+                  <a href="bullet train.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./chhichhore.avif" class="card-img-top" alt="Chhichhore">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Chhichhore</h5>
+                  <a href="chhichhore.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./jumanji.jpg" class="card-img-top" alt="Jumanji">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Jumanji</h5>
+                  <a href="jumanji.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Third Slide -->
+        <div class="carousel-item">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./pathan.jpg" class="card-img-top" alt="Pathaan">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Pathaan</h5>
+                  <a href="pathan.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./titanic.jpg" class="card-img-top" alt="Titanic">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Titanic</h5>
+                  <a href="titanic.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="saiyaara.jpg" class="card-img-top" alt="Saiyaara">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Saiyaara</h5>
+                  <a href="saiyaara.html" class="btn btn-danger">Book Ticket</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#movieCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#movieCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </div>
+</body>
+
+</html>

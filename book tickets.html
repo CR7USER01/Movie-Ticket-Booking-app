@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Theatre - Berhampur</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .theatre-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+    }
+    .theatre-card h5 {
+      font-weight: bold;
+    }
+    .showtime-btn {
+      margin: 5px;
+      border-radius: 25px;
+      padding: 8px 18px;
+      font-weight: 500;
+      background: #ff4b2b;
+      color: white;
+      border: none;
+      transition: 0.3s;
+    }
+    .showtime-btn:hover {
+      background: #ff416c;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container mt-4">
+    <h2 class="text-center mb-4">🎬 Select Theatre - Berhampur (Odisha)</h2>
+
+    <!-- Theatre 1 -->
+    <div class="theatre-card">
+      <h5>INOX – Reliance Mall</h5>
+      <p>2D | Dolby Atmos | English/Hindi</p>
+      <button class="showtime-btn" onclick="goToSeats('INOX','10:00 AM')">10:00 AM</button>
+      <button class="showtime-btn" onclick="goToSeats('INOX','1:30 PM')">1:30 PM</button>
+      <button class="showtime-btn" onclick="goToSeats('INOX','6:00 PM')">6:00 PM</button>
+      <a href="seats.html" class="btn btn-primary btn-custom">Seats Available</a>
+      <
+    </div>
+
+    <!-- Theatre 2 -->
+    <div class="theatre-card">
+      <h5>Maharaja Talkies</h5>
+      <p>2D | Hindi/Telugu</p>
+      <button class="showtime-btn" onclick="goToSeats('Maharaja Talkies','11:00 AM')">11:00 AM</button>
+      <button class="showtime-btn" onclick="goToSeats('Maharaja Talkies','3:00 PM')">3:00 PM</button>
+      <button class="showtime-btn" onclick="goToSeats('Maharaja Talkies','7:30 PM')">7:30 PM</button>
+      <a href="seats.html" class="btn btn-primary btn-custom">Seats Available</a>
+    </div>
+
+    <!-- Theatre 3 -->
+    <div class="theatre-card">
+      <h5>Satya Mahal</h5>
+      <p>2D | English/Hindi</p>
+      <button class="showtime-btn" onclick="goToSeats('Satya Mahal','9:00 AM')">9:00 AM</button>
+      <button class="showtime-btn" onclick="goToSeats('Satya Mahal','12:45 PM')">12:45 PM</button>
+      <button class="showtime-btn" onclick="goToSeats('Satya Mahal','5:30 PM')">5:30 PM</button>
+      <a href="seats.html" class="btn btn-primary btn-custom">Seats Available</a>
+    </div>
+
+    <!-- Theatre 4 -->
+    <div class="theatre-card">
+      <h5>Jayashree Hall</h5>
+      <p>2D | Hindi Only</p>
+      <button class="showtime-btn" onclick="goToSeats('Jayashree Hall','10:30 AM')">10:30 AM</button>
+      <button class="showtime-btn" onclick="goToSeats('Jayashree Hall','2:15 PM')">2:15 PM</button>
+      <button class="showtime-btn" onclick="goToSeats('Jayashree Hall','8:00 PM')">8:00 PM</button>
+      <a href="seats.html" class="btn btn-primary btn-custom">Seats Available</a>
+    </div>
+
+  </div>
+
+  <script>
+    function goToSeats(theatre, time) {
+      window.location.href = "seats.html?theatre=" + encodeURIComponent(theatre) + "&showtime=" + encodeURIComponent(time);
+    }
+  </script>
+</body>
+</html>

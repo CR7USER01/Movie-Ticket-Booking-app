@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Streams</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+    }
+    .filter-box {
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    .poster {
+      width: 150px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .poster:hover {
+      transform: scale(1.08);
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">BookMyShow Clone</a>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link active" href="streams.html">Streams</a></li>
+        <li class="nav-item"><a class="nav-link" href="sports.html">Sports</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+<div id="streamCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./ls.jpg" class="d-block w-100" alt="Show 1">
+    </div>
+    <div class="carousel-item">
+      <img src="./ls1.jpg" class="d-block w-100" alt="Show 2">
+    </div>
+    <div class="carousel-item">
+      <img src="./ls2.jpg" class="d-block w-100" alt="Show 3">
+    </div>
+    <div class="carousel-item">
+      <img src="./ls3.jpg" class="d-block w-100" alt="Show 3">
+    </div>
+    <div class="carousel-item">
+      <img src="./ls4.jpg" class="d-block w-100" alt="Show 3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#streamCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#streamCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<div class="container-fluid mt-4">
+  <div class="row">
+    <!-- Filters -->
+    <div class="col-md-3">
+      <div class="filter-box">
+        <h5>Genres</h5>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Action</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Drama</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Comedy</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox"> <label>Thriller</label></div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="col-md-9">
+      <h3 class="mb-3">Others</h3>
+      <div class="d-flex flex-wrap gap-3">
+        <img src="./s1.jpg" class="poster">
+        <img src="./s2.png" class="poster">
+        <img src="./s3.png" class="poster">
+        <img src="./s4.png" class="poster">
+        <img src="./s5.jpg" class="poster">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
